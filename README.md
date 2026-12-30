@@ -75,6 +75,8 @@ Uso **Python** para motores determinísticos e laboratórios documentais; **Type
 
 ## Projetos e iniciativas
 
+[Radar Scientific OS](https://github.com/ofelipepeixoto/radar-scientific-os): bancada experimental local para IA, computação quântica simulada e robótica em CPU, com cinco laboratórios, revisão humana e exportação de evidências. Candidata de P&D; não homologada como SaaS ou para operação física.
+
 [Mesa Fiscal](https://github.com/ofelipepeixoto/mesa-fiscal) é um projeto independente que integra três ferramentas públicas da Receita Federal. Oferece simulações educativas de tributos por item e gera, no navegador, o PDF de uma NFS-e nacional já emitida a partir do XML. A [PR #21](https://github.com/ofelipepeixoto/mesa-fiscal/pull/21) entrou na `main`. A geração do PDF no navegador foi verificada em [CI](https://github.com/ofelipepeixoto/mesa-fiscal/actions/runs/45385950841) com XML fictício, sem envio do arquivo. A Mesa Fiscal incorporou a [versão 1.7.3 da calculadora do Regime Regular da Receita Federal](https://github.com/ofelipepeixoto/mesa-fiscal/pull/24). A [CI](https://github.com/ofelipepeixoto/mesa-fiscal/actions/runs/45991629530/attempts/2) verificou as datas de transição do catálogo e a consistência das tabelas atualizadas nos dois motores. Não emite nota nem apura o DAS mensal.
 
 [Radar Agent Desk](https://github.com/ofelipepeixoto/radar-agent-desk) é um kit de terminal que transforma contagens de tarefas, bloqueios e aprovações em um resumo local para revisão. A [demonstração](https://github.com/ofelipepeixoto/radar-agent-desk/blob/18da8bb365411165ae5d2865f62dc7b87644262b/README.md#experimente-no-ubuntu-ou-wsl) funciona offline com dados fictícios; o adaptador Paperclip é opcional.
